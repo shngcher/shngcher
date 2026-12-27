@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm shngcher
 
-<!--
-**shngcher/shngcher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in shngcher, automation and developer experience.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SmartThings open-source DeviceType Handlers and SmartApps code
+
+<img src="https://github-readme-stats.vercel.app/api?username=shngcher&show_icons=true&hide_title=true&theme=nord_dark" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shngcher&layout=compact&theme=nord_dark" height="150" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=shngcher&theme=nord_dark&no-frame=true&row=1&column=4" />
+
